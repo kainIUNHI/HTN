@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"final2\startup_stm32f103xb.o"
+"final2\main.o"
+"final2\stm32f1xx_it.o"
+"final2\stm32f1xx_hal_msp.o"
+"final2\i2c-lcd.o"
+"final2\bmp180_for_stm32_hal.o"
+"final2\stm32f1xx_hal_gpio_ex.o"
+"final2\stm32f1xx_hal_i2c.o"
+"final2\stm32f1xx_hal.o"
+"final2\stm32f1xx_hal_rcc.o"
+"final2\stm32f1xx_hal_rcc_ex.o"
+"final2\stm32f1xx_hal_gpio.o"
+"final2\stm32f1xx_hal_dma.o"
+"final2\stm32f1xx_hal_cortex.o"
+"final2\stm32f1xx_hal_pwr.o"
+"final2\stm32f1xx_hal_flash.o"
+"final2\stm32f1xx_hal_flash_ex.o"
+"final2\stm32f1xx_hal_exti.o"
+"final2\stm32f1xx_hal_tim.o"
+"final2\stm32f1xx_hal_tim_ex.o"
+"final2\system_stm32f1xx.o"
+--strict --scatter "final2\final2.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "final2.map" -o final2\final2.axf
